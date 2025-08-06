@@ -1,6 +1,0 @@
-../Core/Src/i2c.c:31:6:MX_I2C2_Init	8	static
-../Core/Src/i2c.c:75:6:MX_I2C3_SMBUS_Init	8	static
-../Core/Src/i2c.c:122:6:HAL_I2C_MspInit	264	static
-../Core/Src/i2c.c:162:6:HAL_SMBUS_MspInit	272	static
-../Core/Src/i2c.c:211:6:HAL_I2C_MspDeInit	16	static
-../Core/Src/i2c.c:236:6:HAL_SMBUS_MspDeInit	16	static

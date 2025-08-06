@@ -1,6 +1,0 @@
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:93:19:HAL_SMBUSEx_EnableWakeUp	3
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:132:19:HAL_SMBUSEx_DisableWakeUp	3
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:189:19:HAL_SMBUSEx_ConfigFastModePlus	4
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:261:19:HAL_SMBUSEx_SetConfigAutonomousMode	3
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:309:19:HAL_SMBUSEx_GetConfigAutonomousMode	3
-../Drivers/STM32U5xx_HAL_Driver/Src/stm32u5xx_hal_smbus_ex.c:339:19:HAL_SMBUSEx_ClearConfigAutonomousMode	3

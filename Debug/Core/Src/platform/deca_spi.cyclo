@@ -1,4 +1,0 @@
-../Core/Src/platform/deca_spi.c:45:5:openspi	1
-../Core/Src/platform/deca_spi.c:56:5:closespi	1
-../Core/Src/platform/deca_spi.c:69:5:writetospi	2
-../Core/Src/platform/deca_spi.c:108:5:readfromspi	14

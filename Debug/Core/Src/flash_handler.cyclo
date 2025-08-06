@@ -1,3 +1,0 @@
-../Core/Src/flash_handler.cpp:7:19:HAL_StatusTypeDef Flash_Write(uint32_t, uint64_t*, uint32_t)	3
-../Core/Src/flash_handler.cpp:30:19:HAL_StatusTypeDef Flash_Erase(uint32_t)	2
-../Core/Src/flash_handler.cpp:56:6:void Update_Cash_Mem()	1

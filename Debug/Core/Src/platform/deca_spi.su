@@ -1,4 +1,0 @@
-../Core/Src/platform/deca_spi.c:45:5:openspi	4	static
-../Core/Src/platform/deca_spi.c:56:5:closespi	4	static
-../Core/Src/platform/deca_spi.c:69:5:writetospi	32	static
-../Core/Src/platform/deca_spi.c:108:5:readfromspi	32	static,ignoring_inline_asm

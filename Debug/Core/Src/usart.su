@@ -1,7 +1,0 @@
-../Core/Src/usart.c:40:6:MX_USART3_UART_Init	8	static
-../Core/Src/usart.c:84:6:HAL_UART_MspInit	264	static
-../Core/Src/usart.c:183:6:HAL_UART_MspDeInit	16	static
-../Core/Src/usart.c:215:6:HAL_UARTEx_RxEventCallback	16	static
-../Core/Src/usart.c:230:5:UART_GetMessage	24	static
-../Core/Src/usart.c:251:6:UART_SendMessage	16	static
-../Core/Src/usart.c:255:6:HAL_UART_TxCpltCallback	16	static
