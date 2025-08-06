@@ -1,0 +1,15 @@
+../Core/Src/BMI088.c:9:9:BMI088_Init	3
+../Core/Src/BMI088.c:132:13:CS_Acc_On	1
+../Core/Src/BMI088.c:138:13:CS_Acc_Off	1
+../Core/Src/BMI088.c:144:13:CS_Gyr_On	1
+../Core/Src/BMI088.c:150:13:CS_Gyr_Off	1
+../Core/Src/BMI088.c:164:9:BMI088_ReadAccRegister	2
+../Core/Src/BMI088.c:183:9:BMI088_ReadGyrRegister	2
+../Core/Src/BMI088.c:202:9:BMI088_WriteAccRegister	2
+../Core/Src/BMI088.c:215:9:BMI088_WriteGyrRegister	2
+../Core/Src/BMI088.c:235:9:BMI088_ReadAccelerometer	1
+../Core/Src/BMI088.c:259:9:BMI088_ReadGyroscope	1
+../Core/Src/BMI088.c:288:9:BMI088_ReadAccelerometerDMA	2
+../Core/Src/BMI088.c:305:6:BMI088_ReadAccelerometerDMA_Complete	1
+../Core/Src/BMI088.c:322:9:BMI088_ReadGyroscopeDMA	2
+../Core/Src/BMI088.c:339:6:BMI088_ReadGyroscopeDMA_Complete	1

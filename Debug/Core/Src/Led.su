@@ -1,0 +1,4 @@
+../Core/Src/Led.cpp:7:6:void Status_Led_Color(LedColor, uint32_t)	16	static
+../Core/Src/Led.cpp:26:6:void Link_Led(LedColor, uint32_t)	16	static
+../Core/Src/Led.cpp:41:6:void Battery_Led(uint8_t, uint32_t)	24	static
+../Core/Src/Led.cpp:70:6:void Led_Maintanence()	16	static

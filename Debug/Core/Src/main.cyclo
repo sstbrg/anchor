@@ -1,0 +1,11 @@
+../Core/Src/main.cpp:70:6:void SetAnchor_cable_id()	1
+../Core/Src/main.cpp:99:6:void printStt()	1
+../Core/Src/main.cpp:108:6:void print(const char*)	1
+../Core/Src/main.cpp:112:6:void printP(const char*, const char*)	1
+../Core/Src/main.cpp:124:5:int main()	30
+../Core/Src/main.cpp:330:6:void SystemClock_Config()	4
+../Core/Src/main.cpp:383:13:void MX_NVIC_Init()	1
+../Core/Src/main.cpp:397:6:void main_init()	1
+../Core/Src/main.cpp:418:6:void Error_Handler()	1
+../Core/Src/main.cpp:426:1:void __static_initialization_and_destruction_0()	1
+../Core/Src/main.cpp:426:1:cpp)	1

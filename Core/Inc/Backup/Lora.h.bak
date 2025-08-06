@@ -1,0 +1,54 @@
+
+#ifndef LORA_H
+#define LORA_H
+
+#include "stm32u5xx_hal.h"
+#include "sx1276_lora_registers.h"
+#include "lora_communication.h"
+#include "main.h"
+#include "sx1276_lora_structs.h"
+
+LoraStatus_t InitLora( const RadioFrequency_t frequency, const uint8_t payload_lenght );
+
+void ResetLora();
+
+void Lora_Transmit(const uint8_t* tx_buffer, const uint8_t tx_buffer_length);
+
+LoraStatus_t Lora_Receive( void );
+
+void Lora_SetRadioModem( const RadioModems_t modem );
+
+void Lora_SetMode( const LoraMode_t mode );
+
+void Lora_SetFrequency( const RadioFrequency_t frequency );
+
+void ConfigModem( const LoraBandwidth_t bandwidth, const LoraCodingRate_t coding_rate,
+					 const LoraHeaderMode header_mode );
+
+void SetBandwidth( const LoraBandwidth_t bandwidth );
+
+void SetCodingRate( const LoraCodingRate_t coding_rate );
+
+void SetFrequencyHops( const uint8_t frequency_hops );
+
+void Lora_SetAntennaIO( const GPIO_PinState pin_state );
+
+void SetPreambleLength( const uint8_t preamble_length );
+
+void Clear_RxTimeout( );
+
+void Clear_RxDone( );
+
+void WriteRegister( const uint8_t register_address, const uint8_t register_value );
+
+uint8_t ReadRegister( const uint8_t register_address );
+
+ void WriteBuffer( const uint8_t register_address, const uint8_t* buffer,
+								 const uint8_t buffer_length );
+
+void ReadBuffer( const uint8_t register_address, uint8_t* buffer,
+								const uint8_t buffer_length );
+void InitIRQLora(void);
+
+
+#endif

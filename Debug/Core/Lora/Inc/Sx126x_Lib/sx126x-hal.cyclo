@@ -1,0 +1,27 @@
+../Core/Lora/Inc/Sx126x_Lib/radio.hpp:534:5:Radio::Radio(RadioCallbacks_t*)	1
+../Core/Lora/Inc/Sx126x_Lib/radio.hpp:546:13:Radio::~Radio()	1
+../Core/Lora/Inc/Sx126x_Lib/radio.hpp:546:13:virtual Radio::~Radio()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x.hpp:318:5:SX126x::SX126x(RadioCallbacks_t*)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x.hpp:327:13:SX126x::~SX126x()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x.hpp:327:13:virtual SX126x::~SX126x()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:21:1:SX126xHal::SX126xHal(SPI_HandleTypeDef*, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t, GPIO_TypeDef*, uint16_t, uint32_t, uint32_t, GPIO_TypeDef*, uint16_t, RadioCallbacks_t*)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:32:1:SX126xHal::~SX126xHal()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:32:1:virtual SX126xHal::~SX126xHal()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:34:6:virtual void SX126xHal::SpiInit()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:46:6:virtual void SX126xHal::IoIrqInit(DioIrqHandler)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:56:6:virtual void SX126xHal::Reset()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:63:6:virtual void SX126xHal::Wakeup()	2
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:73:6:virtual void SX126xHal::WriteCommand(RadioCommands_t, uint8_t*, uint16_t)	2
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:81:6:virtual void SX126xHal::ReadCommand(RadioCommands_t, uint8_t*, uint16_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:90:6:virtual void SX126xHal::WriteRegister(uint16_t, uint8_t*, uint16_t)	2
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:99:6:virtual void SX126xHal::WriteReg(uint16_t, uint8_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:103:6:virtual void SX126xHal::ReadRegister(uint16_t, uint8_t*, uint16_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:113:9:virtual uint8_t SX126xHal::ReadReg(uint16_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:119:6:virtual void SX126xHal::WriteBuffer(uint8_t, uint8_t*, uint8_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:127:6:virtual void SX126xHal::ReadBuffer(uint8_t, uint8_t*, uint8_t)	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:137:9:virtual uint8_t SX126xHal::GetDioStatus()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:142:9:virtual uint8_t SX126xHal::GetDeviceType()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:146:9:virtual uint8_t SX126xHal::GetFreqSelect()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:150:6:virtual void SX126xHal::AntSwOn()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:154:6:virtual void SX126xHal::AntSwOff()	1
+../Core/Lora/Inc/Sx126x_Lib/sx126x-hal.cpp:159:6:void SX126xHal::InvokeHandler()	5

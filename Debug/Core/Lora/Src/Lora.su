@@ -1,0 +1,28 @@
+../Core/Lora/Src/Lora.cpp:48:6:void Lora_init(LoraRxInfo_t*, DwmInfo_t*)	16	static
+../Core/Lora/Src/Lora.cpp:72:6:void Lora_Status()	8	static,ignoring_inline_asm
+../Core/Lora/Src/Lora.cpp:81:6:void Lora_Operation_RX()	16	static
+../Core/Lora/Src/Lora.cpp:120:6:void Lora_Operation_TX()	16	static
+../Core/Lora/Src/Lora.cpp:134:10:uint16_t scramble(uint16_t)	16	static
+../Core/Lora/Src/Lora.cpp:143:6:void TAG_Lora_Operation_TX(status_bits)	32	static
+../Core/Lora/Src/Lora.cpp:166:6:void ConfigureRadioTx(SX126xHal*, RadioConfigurations_t*)	24	static
+../Core/Lora/Src/Lora.cpp:171:6:void ConfigureRadioRx(SX126xHal*, RadioConfigurations_t*)	24	static
+../Core/Lora/Src/Lora.cpp:176:6:void PrepareBuffer(SX126xHal*, const uint8_t (*)[4])	16	static
+../Core/Lora/Src/Lora.cpp:180:6:void TAG_PrepareBuffer(SX126xHal*, const uint8_t (*)[5])	16	static
+../Core/Lora/Src/Lora.cpp:184:6:void OnRxDone()	4	static
+../Core/Lora/Src/Lora.cpp:192:6:void OnRxTimeout()	4	static
+../Core/Lora/Src/Lora.cpp:198:6:void OnRxError(IrqErrorCode_t)	16	static
+../Core/Lora/Src/Lora.cpp:206:6:void OnTxDone()	8	static
+../Core/Lora/Src/Lora.cpp:213:6:void OnTxTimeout()	8	static
+../Core/Lora/Src/Lora.cpp:221:6:void SetConfiguration(RadioConfigurations_t*, uint16_t)	16	static
+../Core/Lora/Src/Lora.cpp:242:6:void ChangeConfigurations(RadioConfigurations_t*, RadioLoRaBandwidths_t, RadioLoRaCodingRates_t, RadioLoRaSpreadingFactors_t)	16	static
+../Core/Lora/Src/Lora.cpp:247:6:void ConfigureGeneralRadio(SX126xHal*, RadioConfigurations_t*)	16	static
+../Core/Lora/Src/Lora.cpp:262:6:void HAL_GPIO_EXTI_Rising_Callback(uint16_t)	16	static
+../Core/Lora/Src/Lora.cpp:277:6:void GetRssiSnr(int8_t*, int8_t*)	40	static
+../Core/Lora/Src/Lora.cpp:286:5:int Lora_TXIdle()	4	static
+../Core/Lora/Src/Lora.cpp:290:5:int Lora_RXIdle()	4	static
+../Core/Lora/Src/Lora.cpp:294:6:void Update_Lora_Config(LoraRxInfo_t*, DwmInfo_t*)	16	static
+../Core/Lora/Src/Lora.cpp:304:7:void Lora_Debug()	8	static
+../Core/Lora/Src/Lora.cpp:309:1:void __static_initialization_and_destruction_0()	72	static
+../Core/Lora/Src/Lora.cpp:309:1:void __static_initialization_and_destruction_1()	8	static
+../Core/Lora/Src/Lora.cpp:309:1:cpp)	8	static
+../Core/Lora/Src/Lora.cpp:309:1:cpp)	8	static
